@@ -13,7 +13,7 @@ With BYOK off, supported actions use TLDT's hosted provider configuration and av
 
 With BYOK on, connect the keys required for your workflows:
 
-- **OpenRouter** for model generation, including Chat, preparation, and Memory actions.
+- **OpenRouter** or **Google Gemini** for model generation, including Chat, preparation, and Memory actions.
 - **Firecrawl** for supported document conversion, vacancy-link extraction, and research tasks that use it.
 - **Perplexity** for supported external research.
 
@@ -41,10 +41,27 @@ The microphone uses speech-to-text to return a recording as editable text. Revie
 
 Voice input does not automatically submit a message, generate Memory, or publish a change. Recording and transcription failures leave the existing text intact. It is not a realtime voice interviewer or a general audio-file import.
 
-## Browser assistants and documentation access
+## Connect ChatGPT, Codex or another MCP client
 
-In a compatible browser, TLDT exposes page-scoped **WebMCP** actions. On a public profile, an assistant can use the currently open profile's permitted capabilities. In the authenticated owner workspace, supported actions remain bound to your account, and sensitive operations use visible confirmation or the ordinary UI.
+A direct connection lets an assistant work with your TLDT workspace while you are away from the website. The public ChatGPT and Codex plugin listing is in preparation.
 
-This is not a remote account connector that you can install in ChatGPT or Claude to continuously read and update Memory. Use [Import Guide](/memory/import-guide) for the current assistant-to-TLDT export workflow. [Memory Loop](/memory/loop) answer authoring and proposal review stay in the visible TLDT interface.
+1. In a compatible client, add a remote MCP server with the URL `https://tldt.me/api/mcp`. Choose OAuth if prompted.
+2. Sign in to TLDT. Check the client, callback destination and requested access before you select **Allow**. Never paste an access token, password or API key into chat.
+3. Try “Which TLDT profile am I connected to?” Then ask “Open my Memory Board.” A client with interactive views can open the board. A text-only client can list cards and read a selected document in full.
+4. To edit, ask for a specific change and review the full preview. For additional permissions, authorize only the requested actions through TLDT. You can decline and continue using the permissions you already granted.
 
-The documentation site's contextual menu can also connect assistants to the documentation search MCP. That connection searches these help pages; it does not grant access to your TLDT account or career Memory.
+**Read access includes Private and unpublished material.** Results may contain complete notes, transcripts, reports and your private [Search Profile](/profile#review-your-search-profile). A connected assistant can find jobs and read existing results. Explicitly requested [Instant Fit](/jobs/search) and [Fast Check](/public-profile/fast-check) runs or generation can use provider credits. The plugin does not sell anything or apply for jobs.
+
+**Confirm each change separately.** A confirmed edit changes the Editing draft. Save creates an internal Active version for owner workflows. Publication changes the Live version used for visitors. Use the [public link settings](/settings/public-link) to control whether visitors can open your profile.
+
+For imports, remove credentials, ID numbers, card details, health information and unnecessary personal data. Use only material you may share. The plugin can read Markdown and TXT directly. Other supported files require your permission to send the entire file to Firecrawl for text extraction. Review the extracted text before confirming the import.
+
+To disconnect, open TLDT **Settings**, find the connected client and choose **Revoke access**. For a fresh connection, start again from the client. Previously shared copies remain subject to that client’s history and retention controls. See [Privacy](https://tldt.me/privacy) and [support](https://tldt.me/support).
+
+## Browser tools, file import and documentation
+
+**WebMCP** offers tools on the page open in a compatible browser. Public pages expose visitor actions. Owner actions require the signed-in workspace and visible confirmations where applicable.
+
+Use the [Import Guide](/memory/import-guide) to bring files from another assistant without connecting an account. Review the evidence yourself before saving it.
+
+The documentation search MCP reads only these help pages. It cannot open your TLDT workspace or Career Memory.

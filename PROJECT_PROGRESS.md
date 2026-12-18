@@ -1,5 +1,15 @@
 # Documentation progress
 
+## 2026-12-18 · TLDT connections for A-164
+
+Documented 30-day audit retention, removal on accepted deletion and the
+separate lifecycle for remaining account records. Updated the FAQ and
+integration guide to distinguish file import, connected
+owner access and documentation search. Added connection and revocation steps,
+approval boundaries and provider credit guidance. Mintlify build validation
+and the broken-link check passed. Verified scheduled audit cleanup in the
+Production database before release.
+
 ## 2026-11-07: Connect the user workflow with contextual links
 
 Added 263 contextual internal links across all 26 public pages, including every
