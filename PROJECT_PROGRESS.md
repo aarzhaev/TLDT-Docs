@@ -1,5 +1,12 @@
 # Documentation progress
 
+## 2026-12-18 · Self-service deletion and first Memory cards
+
+Updated Account and privacy for the released Settings confirmation, immediate
+access loss and background cleanup. Added the optional initialize-memory skill
+to the import and integration guides, including source choice, retained previews,
+separate draft confirmation and the distinction between Editing and publication.
+
 ## 2026-12-18 · TLDT connections for A-164
 
 Documented 30-day audit retention, removal on accepted deletion and the
